@@ -1,0 +1,17 @@
+# Core
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+websockets>=13.0
+pydantic>=2.7.0
+
+# AI / LLM
+anthropic>=0.40.0
+
+# Audio transcription — choose one:
+openai>=1.50.0            # for Whisper API (cloud)
+# faster-whisper>=1.0.0  # for local offline Whisper
+
+# Utilities
+numpy>=2.0.0
+python-multipart>=0.0.12  # for file upload endpoints if needed
+python-dotenv>=1.0.0
